@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Marcos Junior Oliveira | Desenvolvedor Java & Especialista em Infraestrutura</title>
-  <meta name="description" content="Portfólio e Currículo de Marcos Junior Oliveira. Desenvolvedor Java Back-End (Spring Boot, APIs REST, SQL) e Especialista em Infraestrutura / SysAdmin (Proxmox, Docker, Linux, Zabbix)." />
-  <meta name="keywords" content="Marcos Junior Oliveira, Desenvolvedor Java, Spring Boot, Backend, Infraestrutura, Proxmox, Docker, Linux, Zabbix, SysAdmin, Curitiba" />
+  <meta name="description" content="Portfólio e Currículo de Marcos Junior Oliveira. Desenvolvedor Java Back-End (Spring Boot, Spring Security, JPA, PostgreSQL, Testcontainers) com experiência em Infraestrutura Linux, Proxmox e Docker." />
+  <meta name="keywords" content="Marcos Junior Oliveira, Desenvolvedor Java, Spring Boot, Spring Security, PostgreSQL, Backend, Rust, Infraestrutura, Proxmox, Docker, Linux, Zabbix, SysAdmin, Curitiba" />
   <meta name="author" content="Marcos Junior Oliveira" />
 
   <!-- Open Graph / Redes Sociais -->
@@ -120,7 +120,7 @@
         </div>
         <div class="metric-card">
           <div class="metric-value">Java + Spring</div>
-          <div class="metric-desc">Arquitetura Limpa, APIs RESTful & Multithreading</div>
+          <div class="metric-desc">Spring Security, JPA, PostgreSQL & Testcontainers</div>
         </div>
         <div class="metric-card">
           <div class="metric-value">Proxmox & Docker</div>
@@ -159,9 +159,9 @@
             automação de deploys e sistemas operacionais Linux/Windows</strong>.
           </p>
           <p>
-            Paralelamente, aplico essa base sistêmica no desenvolvimento <strong>Back-End com Java (8/11/17) e Spring Boot</strong>. 
-            Escrevo código limpo (Clean Code), estruturo APIs RESTful escaláveis e projeto soluções desktop e web já preparadas para 
-            facilidade de deploy, consumo de recursos otimizado e monitoramento proativo.
+            Paralelamente, aplico essa base sistêmica no desenvolvimento <strong>Back-End com Java (17/21/25) e Spring Boot</strong>: 
+            desenvolvo sistemas web com Spring Security, PostgreSQL e testes de integração, aplicações desktop com instaladores 
+            gerados em CI e, nas horas vagas, ferramentas de rede de baixo nível em <strong>Rust</strong>.
           </p>
         </div>
 
@@ -172,7 +172,7 @@
             </div>
             <div>
               <h4>Foco em Engenharia Back-End</h4>
-              <p>Domínio de Programação Orientada a Objetos, concorrência/multithreading, bancos relacionais SQL, arquitetura limpa e testes.</p>
+              <p>Programação Orientada a Objetos, Spring Boot, segurança web, bancos relacionais com migrations versionadas, testes de integração com Testcontainers e desenvolvimento com agentes de IA.</p>
             </div>
           </div>
 
@@ -219,16 +219,19 @@
           </div>
           <p class="skill-group-desc">Desenvolvimento de aplicações sólidas, com forte controle de memória, concorrência e padrões de projeto.</p>
           <div class="tags-container">
-            <span class="tech-tag highlight-tag">Java (8 / 11 / 17)</span>
+            <span class="tech-tag highlight-tag">Java (17 / 21 / 25)</span>
             <span class="tech-tag highlight-tag">Spring Boot</span>
+            <span class="tech-tag">Spring Security</span>
+            <span class="tech-tag">Spring Data JPA / Hibernate</span>
             <span class="tech-tag">APIs RESTful</span>
-            <span class="tech-tag">SQL & Relational DBs</span>
-            <span class="tech-tag">Clean Architecture</span>
-            <span class="tech-tag">Clean Code</span>
-            <span class="tech-tag">Multithreading & Concorrência</span>
-            <span class="tech-tag">Java Swing & JNA</span>
-            <span class="tech-tag">HttpClient & Gson</span>
-            <span class="tech-tag">Maven</span>
+            <span class="tech-tag">PostgreSQL & Flyway</span>
+            <span class="tech-tag">JUnit 5 & Testcontainers</span>
+            <span class="tech-tag">Thymeleaf</span>
+            <span class="tech-tag">JavaFX & Swing</span>
+            <span class="tech-tag">Apache PDFBox</span>
+            <span class="tech-tag">Maven & Gradle</span>
+            <span class="tech-tag">Rust (Tokio)</span>
+            <span class="tech-tag">TypeScript</span>
           </div>
         </div>
 
@@ -266,6 +269,8 @@
             <span class="tech-tag">Redes de Computadores</span>
             <span class="tech-tag">Firewall & Roteamento</span>
             <span class="tech-tag">Diagnóstico de Conectividade</span>
+            <span class="tech-tag">nftables & TPROXY</span>
+            <span class="tech-tag">Captura de Pacotes (libpcap)</span>
             <span class="tech-tag">Segurança da Informação</span>
           </div>
         </div>
@@ -279,6 +284,9 @@
           <p class="skill-group-desc">Processos ágeis, versionamento estrito e resolução analítica de problemas.</p>
           <div class="tags-container">
             <span class="tech-tag highlight-tag">Git & GitHub</span>
+            <span class="tech-tag">GitHub Actions (CI/CD)</span>
+            <span class="tech-tag highlight-tag">Agentes de Código (IA)</span>
+            <span class="tech-tag">Engenharia de Prompt & Contexto</span>
             <span class="tech-tag">IntelliJ IDEA</span>
             <span class="tech-tag">VS Code</span>
             <span class="tech-tag">Postman / Insomnia</span>
@@ -376,89 +384,250 @@
       <div class="section-header">
         <span class="section-tag">Portfólio Prático</span>
         <h2 class="section-title">Projetos & Implementações</h2>
-        <p class="section-desc">Projetos de software back-end e arquitetura de infraestrutura com desafios reais de engenharia.</p>
+        <p class="section-desc">Aplicações Java (web e desktop), ferramentas de rede em Rust e a infraestrutura que mantenho no CBMPR.</p>
       </div>
 
       <div class="projects-grid">
 
-        <!-- Projeto 1: MEMOIR (Java Back-End / Desktop) -->
         <div class="project-card" data-category="backend">
           <div class="project-card-header">
-            <div class="project-type-tag badge-backend">Java Back-End / Desktop</div>
-            <span class="project-status">Projeto Ativo</span>
+            <div class="project-type-tag badge-backend">Spring Boot · Web</div>
+            <span class="project-status">Código privado</span>
           </div>
-          <h3 class="project-title">MEMOIR – Catálogo de Jogos & Engine Desktop</h3>
+          <h3 class="project-title">ProjectNews – Portal de Notícias e Comunidade de Jogos</h3>
           <p class="project-summary">
-            Aplicação desktop multiplataforma (Windows e Linux) desenvolvida com foco estrito em <strong>Clean Architecture</strong>, 
-            alta performance e resiliência em operações assíncronas.
+            Aplicação web completa com renderização no servidor: notícias com editor Markdown, importação automática de feeds RSS, catálogo de jogos e contas de jogador com backlog, reviews, comentários moderados e sistema de XP.
           </p>
           <div class="project-highlights">
             <div class="highlight-point">
-              <strong>Integração com APIs RESTful:</strong> Comunicação nativa via <code>HttpClient</code> e serialização/desserialização de payloads complexos utilizando <code>Gson</code>.
+              <strong>Segurança em camadas:</strong> Spring Security com perfis ADMIN/EDITOR, CSRF, Content-Security-Policy, sanitização OWASP contra XSS, limite de requisições por IP e usuário de banco com privilégio mínimo.
             </div>
             <div class="highlight-point">
-              <strong>Concorrência & Mitigação de Deadlocks:</strong> Resolução de desafios de multithreading no Windows, isolando recursos nativos do SO (<code>SystemTray</code> e bibliotecas <code>JNA</code>) da Event Dispatch Thread (EDT) do Swing.
+              <strong>Dados versionados:</strong> PostgreSQL 17 com migrations Flyway, Spring Data JPA e cache com Caffeine.
             </div>
             <div class="highlight-point">
-              <strong>Persistência Nativa:</strong> Armazenamento seguro de cache de mídia e dados em conformidade com as especificações de diretórios nativos de cada SO via <code>appdirs</code>.
+              <strong>Testes reais:</strong> 37 classes de teste com JUnit 5, MockMvc e Testcontainers rodando contra um PostgreSQL de verdade; deploy com Docker Compose atrás de proxy reverso.
             </div>
           </div>
           <div class="project-footer">
             <div class="tags-container">
-              <span class="tech-tag">Java 17</span>
-              <span class="tech-tag">Swing / EDT</span>
-              <span class="tech-tag">JNA</span>
-              <span class="tech-tag">REST APIs</span>
-              <span class="tech-tag">HttpClient</span>
-              <span class="tech-tag">Gson</span>
+              <span class="tech-tag">Java 25</span>
+              <span class="tech-tag">Spring Boot 4</span>
+              <span class="tech-tag">Spring Security</span>
+              <span class="tech-tag">JPA / Hibernate</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Flyway</span>
+              <span class="tech-tag">Thymeleaf</span>
+              <span class="tech-tag">Testcontainers</span>
+              <span class="tech-tag">Docker Compose</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend">
+          <div class="project-card-header">
+            <div class="project-type-tag badge-backend">Spring Boot · P2P</div>
+            <span class="project-status">Prova de conceito</span>
+          </div>
+          <h3 class="project-title">NeoVideo – Streaming de Vídeo P2P no Navegador</h3>
+          <p class="project-summary">
+            O criador transmite um vídeo direto do próprio computador para os espectadores, sem upload: o back-end só guarda metadados e coordena quem recebe de quem.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-point">
+              <strong>Coordenação em árvore:</strong> API REST em Spring Boot que distribui os espectadores com no máximo 5 filhos por nó (alocação por BFS), heartbeat e realocação automática de nós desconectados.
+            </div>
+            <div class="highlight-point">
+              <strong>Streaming no navegador:</strong> front-end em TypeScript/Vite com WebTorrent sobre WebRTC, priorizando as partes do vídeo na ordem de reprodução para começar a tocar antes do download terminar.
+            </div>
+            <div class="highlight-point">
+              <strong>Qualidade:</strong> testes unitários do coordenador e testes de integração da API.
+            </div>
+          </div>
+          <div class="project-footer">
+            <div class="tags-container">
+              <span class="tech-tag">Java 25</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">APIs REST</span>
+              <span class="tech-tag">Concorrência</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">WebTorrent</span>
+              <span class="tech-tag">WebRTC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend">
+          <div class="project-card-header">
+            <div class="project-type-tag badge-backend">Java · CI/CD</div>
+            <span class="project-status">Release v1.0.0</span>
+          </div>
+          <h3 class="project-title">BcfToPdfTool – Conversor de Relatórios BIM para PDF</h3>
+          <p class="project-summary">
+            Converte arquivos BCF (BIM Collaboration Format) 2.0, 2.1 e 3.0 em relatórios PDF navegáveis, com interface de arrastar e soltar e modo linha de comando.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-point">
+              <strong>Geração de PDF:</strong> Apache PDFBox com metadados, coordenação, histórico de comentários, imagens do modelo, quebra de página inteligente e marcadores.
+            </div>
+            <div class="highlight-point">
+              <strong>Distribuição automatizada:</strong> pipeline no GitHub Actions que gera instaladores .exe, .deb e .rpm com jpackage, já com o Java embutido.
+            </div>
+          </div>
+          <div class="project-footer">
+            <div class="tags-container">
+              <span class="tech-tag">Java 25</span>
+              <span class="tech-tag">JavaFX</span>
+              <span class="tech-tag">Apache PDFBox</span>
+              <span class="tech-tag">CLI</span>
               <span class="tech-tag">Maven</span>
-              <span class="tech-tag">Clean Architecture</span>
+              <span class="tech-tag">GitHub Actions</span>
+              <span class="tech-tag">jpackage</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/MarcosjuniorDev" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+              <a href="https://github.com/MarcosJuniorDev/BcfToPdfTool" target="_blank" rel="noopener noreferrer" class="project-link-btn">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                Ver Repositório
+                Repositório
+              </a>
+              <a href="https://github.com/MarcosJuniorDev/BcfToPdfTool/releases" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                Downloads
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Projeto 2: APIs RESTful com Spring Boot & Docker -->
         <div class="project-card" data-category="backend">
           <div class="project-card-header">
-            <div class="project-type-tag badge-backend">Spring Boot & Cloud</div>
-            <span class="project-status">Back-End Moderno</span>
+            <div class="project-type-tag badge-backend">Java Desktop</div>
+            <span class="project-status">Release v1.0.0</span>
           </div>
-          <h3 class="project-title">APIs RESTful com Spring Boot, JPA & PostgreSQL</h3>
+          <h3 class="project-title">MvnPdf Studio – Editor de PDF Offline</h3>
           <p class="project-summary">
-            Desenvolvimento de microsserviços e APIs corporativas seguindo padrões REST, arquitetura em camadas (Controller, Service, Repository) 
-            e deploy conteinerizado.
+            Alternativa local e privada aos sites de PDF: nenhum arquivo sai do computador do usuário.
           </p>
           <div class="project-highlights">
             <div class="highlight-point">
-              <strong>Persistência & Modelagem Relacional:</strong> Mapeamento objeto-relacional com Hibernate/JPA, consultas otimizadas e integridade de dados SQL.
+              <strong>Recursos:</strong> juntar, dividir (por página, intervalo ou faixa), reorganizar e girar páginas com miniaturas e arrastar e soltar, além de proteger ou remover senha de PDFs.
             </div>
             <div class="highlight-point">
-              <strong>Arquitetura & Boas Práticas:</strong> Tratamento centralizado de exceções (ControllerAdvice), DTOs com Bean Validation e documentação OpenAPI.
-            </div>
-            <div class="highlight-point">
-              <strong>Deploy & Containers:</strong> Empacotamento em imagens Docker multi-stage e orquestração de banco de dados via Docker Compose.
+              <strong>Arquitetura:</strong> JavaFX com FXML em MVC, camada de serviço sobre o Apache PDFBox e testes com JUnit 5.
             </div>
           </div>
           <div class="project-footer">
             <div class="tags-container">
-              <span class="tech-tag">Java 17</span>
-              <span class="tech-tag">Spring Boot</span>
-              <span class="tech-tag">Spring Data JPA</span>
-              <span class="tech-tag">PostgreSQL / SQL</span>
-              <span class="tech-tag">Docker Compose</span>
-              <span class="tech-tag">Postman</span>
+              <span class="tech-tag">Java 21</span>
+              <span class="tech-tag">JavaFX / FXML</span>
+              <span class="tech-tag">Apache PDFBox</span>
+              <span class="tech-tag">MVC</span>
+              <span class="tech-tag">JUnit 5</span>
+              <span class="tech-tag">Maven</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/MarcosjuniorDev" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+              <a href="https://github.com/MarcosJuniorDev/MvnPdf" target="_blank" rel="noopener noreferrer" class="project-link-btn">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                Ver Repositório
+                Repositório
               </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="backend">
+          <div class="project-card-header">
+            <div class="project-type-tag badge-backend">Java Desktop</div>
+            <span class="project-status">Projeto ativo</span>
+          </div>
+          <h3 class="project-title">Memoir – Backup de Saves de Jogos</h3>
+          <p class="project-summary">
+            Aplicação desktop para Windows e Linux que organiza a biblioteca de jogos e faz backup e restauração dos arquivos de save.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-point">
+              <strong>Backup inteligente:</strong> detecção de alterações por hash para evitar cópias repetidas e backup automático quando o processo do jogo encerra.
+            </div>
+            <div class="highlight-point">
+              <strong>Integrações:</strong> capas buscadas na API SteamGridDB (HttpClient + Gson), ícone na bandeja do sistema e dados salvos nos diretórios nativos de cada SO.
+            </div>
+          </div>
+          <div class="project-footer">
+            <div class="tags-container">
+              <span class="tech-tag">Java 25</span>
+              <span class="tech-tag">Swing / FlatLaf</span>
+              <span class="tech-tag">Gson</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">SystemTray</span>
+              <span class="tech-tag">Maven</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/MarcosJuniorDev/Memoir" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                Repositório
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="all">
+          <div class="project-card-header">
+            <div class="project-type-tag badge-neutral">Rust · Redes</div>
+            <span class="project-status">Uso pessoal</span>
+          </div>
+          <h3 class="project-title">A2 Meter – Medidor de Desempenho em Tempo Real para Jogos</h3>
+          <p class="project-summary">
+            Medidor de dano e overlay para um MMORPG rodando via Proton no Linux. Lê passivamente o tráfego do servidor, sem injetar nada no jogo nem ler sua memória.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-point">
+              <strong>Rede de baixo nível:</strong> captura com libpcap e filtro BPF só para as conexões do jogo, remontagem TCP e decodificação do protocolo binário (varint, LZ4). A permissão de captura é descartada logo após abrir a interface.
+            </div>
+            <div class="highlight-point">
+              <strong>Arquitetura:</strong> workspace Rust com 10 módulos, daemon de captura separado da interface, servidor HTTP/SSE local protegido por token e overlay nativo no Wayland (GTK4 + layer-shell).
+            </div>
+            <div class="highlight-point">
+              <strong>Testes:</strong> cerca de 170 testes, incluindo replay de capturas .pcap reais.
+            </div>
+          </div>
+          <div class="project-footer">
+            <div class="tags-container">
+              <span class="tech-tag">Rust</span>
+              <span class="tech-tag">libpcap / BPF</span>
+              <span class="tech-tag">TCP</span>
+              <span class="tech-tag">GTK4</span>
+              <span class="tech-tag">Wayland</span>
+              <span class="tech-tag">SSE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="all">
+          <div class="project-card-header">
+            <div class="project-type-tag badge-neutral">Rust · Eng. Reversa</div>
+            <span class="project-status">Uso pessoal</span>
+          </div>
+          <h3 class="project-title">Cliente Linux para Serviço de Otimização de Rotas de Jogos</h3>
+          <p class="project-summary">
+            Cliente Linux nativo e não oficial para um serviço comercial de redução de ping, que só existe para Windows. Feito para uso pessoal com assinatura própria, roteia o tráfego dos jogos (nativos e via Proton/Wine) pela rede do serviço usando o mesmo protocolo do cliente oficial.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-point">
+              <strong>Engenharia reversa:</strong> reconstrução da API (HTTPS + Protobuf) e do protocolo de túnel com criptografia AES/RSA, validados byte a byte contra capturas do cliente oficial.
+            </div>
+            <div class="highlight-point">
+              <strong>Rede no kernel:</strong> desvio do tráfego por jogo com nftables + TPROXY e cgroups, escolha automática de rota, duas rotas simultâneas e troca de servidor sem derrubar a partida.
+            </div>
+            <div class="highlight-point">
+              <strong>Qualidade:</strong> Rust + Tokio, interface em egui e cerca de 215 testes, incluindo testes em network namespaces.
+            </div>
+          </div>
+          <div class="project-footer">
+            <div class="tags-container">
+              <span class="tech-tag">Rust</span>
+              <span class="tech-tag">Tokio</span>
+              <span class="tech-tag">nftables / TPROXY</span>
+              <span class="tech-tag">Protobuf</span>
+              <span class="tech-tag">AES / RSA</span>
+              <span class="tech-tag">egui</span>
             </div>
           </div>
         </div>
@@ -578,7 +747,13 @@
         
         <!-- Faculdade -->
         <div class="edu-card main-degree">
-          <div class="edu-badge">Graduação Tecnológica</div>
+          <div class="edu-badge">Pós-Graduação · Em andamento</div>
+          <h3 class="edu-title">Especialização em Gestão da Segurança Pública</h3>
+          <div class="edu-institution">Unespar • Jan/2025 – Jan/2027</div>
+          <p class="edu-desc">
+            Especialização que complementa minha atuação em TI no Corpo de Bombeiros Militar do Paraná.
+          </p>
+          <div class="edu-badge" style="margin-top:1.5rem">Graduação Tecnológica</div>
           <h3 class="edu-title">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
           <div class="edu-institution">Unopar • Concluído em 2021</div>
           <p class="edu-desc">
@@ -656,7 +831,7 @@
           <div class="cv-details">
             <span class="cv-badge badge-backend">Perfil Back-End</span>
             <h3>Currículo: Desenvolvedor Java</h3>
-            <p>Focado em Java (8/11/17), Spring Boot, APIs RESTful, SQL, Clean Code e integração de sistemas.</p>
+            <p>Uma página, focado em Java, Spring Boot, Spring Security, PostgreSQL, testes e projetos práticos.</p>
           </div>
           <div class="cv-actions">
             <a href="CurriculoMarcosAttJava.pdf" download="Curriculo_Marcos_Junior_Java.pdf" class="btn btn-primary btn-block">
